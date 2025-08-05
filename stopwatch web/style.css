@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #92d0ec;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.stopwatch-container {
+  background: #db8c8c;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(41, 194, 80, 0.1);
+  text-align: center;
+}
+
+#display {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.controls button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
